@@ -55,11 +55,13 @@ projects:
         - structured output, маршрутизация моделей, кэш
         - биллинг AI-токенов и подписок
       metrics: [расходы на LLM -40%]
-    - id: rag
-      repo: https://github.com/DaVinci113/rag_use
-      scope: [PDF/DOCX/TXT, чанкинг 1000/200, Qdrant, bge-small-en-v1.5, фильтр прав до retrieval, локальные эмбеддинги, eval-набор, MCP]
       
   pet:
+    - id: rag
+      repo: https://github.com/DaVinci113/rag_use
+      maturity: production-ready
+      highlight: true
+      scope: [PDF/DOCX/TXT, чанкинг 1000/200, Qdrant, bge-small-en-v1.5, фильтр прав до retrieval, локальные эмбеддинги, eval-набор, MCP]
     - id: voice
       repo: https://github.com/DaVinci113/voice_assistant
       scope: [Vosk ru small, wake-word, state machine, локальный Qwen через llama.cpp, TTS, SoundDevice + queue, partial results, таймаут 10 с]

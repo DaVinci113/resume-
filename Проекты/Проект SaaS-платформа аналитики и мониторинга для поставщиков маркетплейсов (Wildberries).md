@@ -22,7 +22,6 @@ stack:
   - Javascript
 tags:
   - project
-create date: 2026-08-09
 ---
 
 # Описание

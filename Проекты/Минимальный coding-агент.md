@@ -1,3 +1,15 @@
+---
+type: project
+project: Минимальный coding-агент
+work: Свои проекты
+role: backend developer/AI developer
+stack:
+  - Python
+  - Git
+  - LLM
+tags:
+  - project
+---
 # Описание
 Минимальный coding-агент, написанный с нуля без агентных фреймворков. Учебный проект: цель - разобраться в механике tool calling изнутри.
 

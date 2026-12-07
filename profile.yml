@@ -1,0 +1,82 @@
+version: 1
+updated: 2026-12-07
+
+person:
+  name: Максим Погодин
+  location: Калининград, РФ
+  timezone: MSK-1
+  contacts:
+    telegram: "@DaVinci113"
+    email: maxim.pogodin86@gmail.com
+    phone: "+79520551370"
+    github: https://github.com/DaVinci113
+  work_format: [remote, hybrid_kaliningrad]
+  relocation: false
+  salary_target_net_rub: [150000, 200000]
+  english: B2
+  education:
+    university: КГТУ
+    specialty: Теплогазоснабжение и вентиляция
+    year: 2017
+    status: incomplete
+    profile_training: self-taught since 2023
+
+experience:
+  commercial_total_as_of_2026_12: 3y9m
+  roles:
+    - company: WB Monitor, e-commerce
+      start: 2025-06
+      end: null
+      role: fullstack / backend + AI
+    - company: Freelance
+      start: 2023-03
+      end: 2025-06
+      role: python developer
+
+projects:
+  commercial:
+    - id: wb-monitoring
+      name: Мониторинг маркетплейса
+      scope:
+        - сбор и отслеживание изменений: цены, остатки, продажи, отзывы, картинки, описание
+        - история показателей и графики по заданному интервалу
+        - уведомления об изменениях в Telegram
+        - Celery + Redis, Celery Beat, трекинг статусов задач
+        - биллинг: 4 тарифа, триал, YooKassa, идемпотентные вебхуки
+        - docker-compose из 5 сервисов, Nginx, автопродление SSL
+      users: платящие селлеры
+      metrics: [uptime 99.9%]
+    - id: wb-ai-assistant
+      name: AI-ассистент для продавцов
+      scope:
+        - анализ карточек на слабые места и рекомендации по улучшению
+        - генерация контента: рилсы, презентации, шортсы
+        - автоответчик на отзывы с контекстом и черновиком для рискованных тем
+        - structured output, маршрутизация моделей, кэш
+        - биллинг AI-токенов и подписок
+      metrics: [расходы на LLM -40%]
+    - id: rag
+      repo: https://github.com/DaVinci113/rag_use
+      scope: [PDF/DOCX/TXT, чанкинг 1000/200, Qdrant, bge-small-en-v1.5, фильтр прав до retrieval, локальные эмбеддинги, eval-набор, MCP]
+      
+  pet:
+    - id: voice
+      repo: https://github.com/DaVinci113/voice_assistant
+      scope: [Vosk ru small, wake-word, state machine, локальный Qwen через llama.cpp, TTS, SoundDevice + queue, partial results, таймаут 10 с]
+      measured_latency: null
+    - id: vpn
+      scope: [aiogram, SQLAlchemy 2 async, aiosqlite, выдача доступа через API панели, QR-конфиги, подписки, aiohttp-socks]
+    - id: web-automation
+      scope: [Selenium, Playwright, динамический контент, селекторы и XPath, прокси]
+
+stack:
+  strong: [Python, FastAPI, Django, PostgreSQL, Celery, Redis, aiogram, aiohttp, Docker, Linux, Nginx, Git, pytest, LLM API, RAG, tool calling, guardrails, evals, MCP, Selenium, Playwright]
+  basic: [JavaScript, HTML/CSS, CI/CD, websockets]
+  not_production: [Kafka, RabbitMQ, ClickHouse, MongoDB, Elasticsearch, Kubernetes, 1C, VBA, n8n, Make, LangGraph, CrewAI, OAuth2 full refresh flows, Go, Java, Delphi, Vue/Nuxt]
+
+rules:
+  - не смешивать wb-monitoring и wb-ai-assistant
+  - не заявлять измеренную задержку голосового ассистента
+  - не заявлять >1000 RPS и enterprise legacy scale
+  - not_production не называть опытом
+  - при нехватке факта спрашивать, не выдумывать

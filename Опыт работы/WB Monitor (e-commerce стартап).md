@@ -31,7 +31,7 @@ create date: 2026-08-09
 - Bash
 - Yookassa
 - Git
-- - Javascript
+- Javascript
 
 ## Обязанности
 

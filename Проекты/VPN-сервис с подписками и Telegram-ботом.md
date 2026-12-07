@@ -44,4 +44,4 @@ Telegram-бота. Пользователь регистрируется, опл
   без ручных операций оператора.
 - Асинхронный контур на SQLAlchemy 2.0 - первый опыт с ORM вне Django.
 
-Код: [VPN Reg](https://github.com/DaVinci113/new_vpn_registration)
+#  Код: [VPN Reg](https://github.com/DaVinci113/new_vpn_registration)

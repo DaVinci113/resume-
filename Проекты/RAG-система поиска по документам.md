@@ -49,4 +49,4 @@ tags:
   fallback rate, стоимость на запрос, p50/p95 задержки.
 - Открытый код, можно показать и разобрать на интервью.
 
-Код: [rag project](https://github.com/DaVinci113/rag_use)
+# Код: [rag project](https://github.com/DaVinci113/rag_use)

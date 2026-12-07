@@ -5,7 +5,7 @@ Telegram: [@DaVinci113](https://t.me/DaVinci113) · Email: maxim.pogodin86@gmail
 
 ## Коротко
 
-Python-разработчик, 3 года 8 месяцев коммерческой разработки. Backend на FastAPI и Django,
+Python-разработчик, 3 года 10 месяцев коммерческой разработки. Backend на FastAPI и Django,
 PostgreSQL, фоновые задачи на Celery + Redis, интеграции с внешними API, деплой на Linux в Docker.
 
 Последние 1.5 года - коммерческая AI-функциональность: LLM-анализ данных, генерация контента,

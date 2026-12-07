@@ -1,7 +1,7 @@
 # Максим Погодин - Python Backend / AI Developer
 
 Калининград · удалённо · готов к гибриду в Калининграде
-Telegram: [@DaVinci113](https://t.me/DaVinci113) · Email: maxim.pogodin86@gmail.com · Тел: +7 (952) 055-13-70
+Telegram: [@DaVinci113](https://t.me/DaVinci113) · Email: [gmail](mailto:maxim.pogodin86@gmail.com)
 
 ## Коротко
 

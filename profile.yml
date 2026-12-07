@@ -66,6 +66,10 @@ projects:
       repo: https://github.com/DaVinci113/voice_assistant
       scope: [Vosk ru small, wake-word, state machine, локальный Qwen через llama.cpp, TTS, SoundDevice + queue, partial results, таймаут 10 с]
       measured_latency: null
+    - id: simple-agent
+      repo: https://github.com/DaVinci113/simple_agent
+      maturity: demo
+      scope: [агентный цикл с нуля без фреймворков, JSON-схемы инструментов, tool_call_id и история сообщений, max_steps против зацикливания, подтверждение человеком перед инструментом, ошибка инструмента возвращается модели, локальный LLM через OpenAI-совместимый endpoint, bash/web_search/system_os]
     - id: vpn
       scope: [aiogram, SQLAlchemy 2 async, aiosqlite, выдача доступа через API панели, QR-конфиги, подписки, aiohttp-socks]
     - id: web-automation

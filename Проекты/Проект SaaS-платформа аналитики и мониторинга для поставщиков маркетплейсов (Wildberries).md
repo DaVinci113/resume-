@@ -71,5 +71,5 @@ create date: 2026-08-09
 
 
 ## Связи
-- Место работы: [[ИП Немцова Любовь Викторовна]]
+- Место работы: [WB Monitor, e-commerce]
 - Знания: [[Python]], [[Django]], [[FastAPI]], [[Javascript]], [[Aiogram]], [[Aiohttp]], [[Requests]], [[PostgreSQL]], [[Celery]], [[Redis]], [[Docker]], [[Nginx]], [[Linux]], [[Bash]], [[Yookassa]], [[Git]]

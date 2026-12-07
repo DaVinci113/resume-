@@ -14,23 +14,24 @@ create date: 2026-08-09
 # Описание
 
 ## Стек
-- [[Python]]
-- [[Django]]
-- [[FastAPI]]
-- [[Aiogram]]
-- [[Aiohttp]]
-- [[Requests]]
-- [[PostgreSQL]]
-- [[Celery]]
-- [[Redis]]
-- [[Docker]]
-- [[Nginx]]
-- [[Linux]]
-- [[Bash]]
-- [[Yookassa]]
-- [[Javascript]]
-- [[LLM]]
-- [[Git]]
+- Python
+- Django
+- FastAPI
+- LLM
+- AI
+- Aiogram
+- Aiohttp
+- Requests
+- PostgreSQL
+- Celery
+- Redis
+- Docker
+- Nginx
+- Linux
+- Bash
+- Yookassa
+- Git
+- - Javascript
 
 ## Обязанности
 

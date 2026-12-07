@@ -7,6 +7,7 @@ stack:
   - Python
   - Django
   - Celery
+  - FastAPI
   - Redis
   - Aiohttp
   - Requests
@@ -18,7 +19,6 @@ stack:
   - LLM
 tags:
   - project
-create date: 2026-08-09
 ---
 
 # Описание
